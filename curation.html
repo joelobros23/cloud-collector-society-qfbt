@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Curator's Gallery | Atmospheric Artisans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 font-light">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif tracking-tighter text-slate-800">NEPHO<span class="text-sky-400">S</span></div>
+            <div class="space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="index.html" class="hover:text-sky-500 transition-colors">Home</a>
+                <a href="shop.html" class="hover:text-sky-500 transition-colors">Shop</a>
+                <a href="curation.html" class="text-sky-600">Curation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-[60vh] flex items-center justify-center overflow-hidden pt-20">
+        <img src="https://images.pexels.com/photos/31362791/pexels-photo-31362791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Curated Sky" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-slate-900/30"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-serif text-white mb-4">The Curator's Gallery</h1>
+            <p class="text-white/90 text-lg max-w-2xl mx-auto">A seasonal selection of the world's rarest atmospheric captures, hand-picked for the discerning enthusiast.</p>
+        </div>
+    </section>
+
+    <!-- Curation Philosophy -->
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-sky-500 font-bold uppercase tracking-widest text-xs">Our Standard</span>
+                <h2 class="text-4xl font-serif mt-4 mb-6 leading-tight">Harvesting the Ephemeral with Precision</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">Every bottle in our curation gallery has undergone a rigorous 14-point stabilization process. We don't just capture air; we capture the specific humidity, pressure, and particulate memory of a moment in time.</p>
+                <p class="text-slate-600 leading-relaxed">Our artisans spend months in remote locations—from the high peaks of the Andes to the misty fjords of Norway—waiting for the perfect alignment of thermal currents.</p>
+            </div>
+            <div class="relative">
+                <img src="https://images.pexels.com/photos/17845890/pexels-photo-17845890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Laboratory Extraction" class="rounded-lg shadow-2xl">
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-xl hidden md:block border border-slate-100">
+                    <p class="text-sm italic text-slate-500">"Stabilization is an art of patience."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Artisans -->
+    <section class="bg-slate-100 py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif">The Master Harvesters</h2>
+                <div class="h-1 w-20 bg-sky-400 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Artisan 1 -->
+                <div class="group">
+                    <div class="overflow-hidden mb-6 aspect-[4/5]">
+                        <img src="https://images.pexels.com/photos/5710764/pexels-photo-5710764.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mist Harvester" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <h3 class="text-xl font-serif mb-2">Elena Vance</h3>
+                    <p class="text-sky-600 text-sm font-bold mb-3 uppercase tracking-tighter">Specialty: Maritime Stratus</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Operating out of the Outer Hebrides, Vance focuses on the saline-heavy mists that define the Scottish coastline.</p>
+                </div>
+
+                <!-- Artisan 2 -->
+                <div class="group">
+                    <div class="overflow-hidden mb-6 aspect-[4/5]">
+                        <img src="https://images.pexels.com/photos/4028952/pexels-photo-4028952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Atmospheric Lab" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <h3 class="text-xl font-serif mb-2">Dr. Aris Thorne</h3>
+                    <p class="text-sky-600 text-sm font-bold mb-3 uppercase tracking-tighter">Specialty: High-Altitude Cirrus</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Using proprietary vacuum drones, Dr. Thorne captures the ice-crystal formations of the upper troposphere.</p>
+                </div>
+
+                <!-- Artisan 3 -->
+                <div class="group">
+                    <div class="overflow-hidden mb-6 aspect-[4/5]">
+                        <img src="https://images.pexels.com/photos/17845906/pexels-photo-17845906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Glassware" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    </div>
+                    <h3 class="text-xl font-serif mb-2">Julian Marc</h3>
+                    <p class="text-sky-600 text-sm font-bold mb-3 uppercase tracking-tighter">Specialty: Urban Cumulus</p>
+                    <p class="text-slate-500 text-sm leading-relaxed">Marc explores the intersection of industrial particulates and natural condensation in metropolitan micro-climates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Grid -->
+    <section class="py-24 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://images.pexels.com/photos/31106203/pexels-photo-31106203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud 1" class="w-full h-64 object-cover">
+            <img src="https://images.pexels.com/photos/37098587/pexels-photo-37098587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud 2" class="w-full h-64 object-cover">
+            <img src="https://images.pexels.com/photos/32637595/pexels-photo-32637595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud 3" class="w-full h-64 object-cover">
+            <img src="https://images.pexels.com/photos/31362791/pexels-photo-31362791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud 4" class="w-full h-64 object-cover">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <div class="text-3xl font-serif tracking-tighter mb-6">NEPHOS</div>
+                <p class="text-slate-400 max-w-sm">Elevating domestic atmospheres through the preservation of rare meteorological phenomena. Each bottle is a testament to the beauty of the fleeting.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-xs text-sky-400">Navigation</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                    <li><a href="shop.html" class="hover:text-white transition-colors">Shop</a></li>
+                    <li><a href="curation.html" class="hover:text-white transition-colors">Curation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-xs text-sky-400">Contact</h4>
+                <p class="text-slate-400 text-sm leading-loose">
+                    Inquiries: studio@nephos.cloud<br>
+                    Press: media@nephos.cloud<br>
+                    Observatory: 44.0° N, 7.5° E
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-800 text-slate-500 text-xs flex justify-between items-center">
+            <p>&copy; 2023 NEPHOS Atmospheric Artisans. All Rights Reserved.</p>
+            <p>Stabilized in Glass.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
