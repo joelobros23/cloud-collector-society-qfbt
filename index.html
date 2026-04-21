@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheris | Hand-Harvested Atmospheric Clouds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900 font-sans selection:bg-blue-100 selection:text-blue-600">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-light tracking-widest uppercase text-slate-800">
+                Aetheris<span class="font-bold text-blue-400">.</span>
+            </div>
+            <div class="hidden md:flex space-x-12 text-sm uppercase tracking-widest font-medium">
+                <a href="index.html" class="hover:text-blue-500 transition-colors">Home</a>
+                <a href="shop.html" class="hover:text-blue-500 transition-colors">The Vault</a>
+                <a href="curation.html" class="hover:text-blue-500 transition-colors">Atmospheric Curation</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <button class="text-slate-600 hover:text-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/17845890/pexels-photo-17845890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mist" class="w-full h-full object-cover grayscale opacity-80 scale-105 animate-pulse-slow">
+            <div class="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-white"></div>
+        </div>
+        <div class="relative z-10 text-center px-6">
+            <h1 class="text-5xl md:text-8xl font-thin tracking-tighter text-slate-900 mb-6">
+                Capture the <span class="italic">Ephemeral</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-600 leading-relaxed font-light mb-10">
+                Artisanal atmospheric bottling for the modern sanctuary. We harvest high-altitude cirrus, storm-front cumulonimbus, and morning mist for the home climate enthusiast.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="shop.html" class="px-10 py-4 bg-slate-900 text-white text-sm uppercase tracking-widest hover:bg-blue-600 transition-all duration-500">Explore the Collection</a>
+                <a href="curation.html" class="px-10 py-4 border border-slate-900 text-slate-900 text-sm uppercase tracking-widest hover:bg-slate-50 transition-all duration-500">The Curation Process</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="py-24 bg-white px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="max-w-md">
+                    <h2 class="text-3xl font-light mb-4">Limited Harvesters</h2>
+                    <p class="text-slate-500 leading-relaxed">Every vessel is a unique atmospheric snapshot, sealed in artisan borosilicate glass with vacuum-preserved integrity.</p>
+                </div>
+                <a href="shop.html" class="text-sm font-bold uppercase tracking-widest border-b border-blue-400 pb-1">View All Vials</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Product 1 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden mb-6 bg-slate-100">
+                        <img src="https://images.pexels.com/photos/5710764/pexels-photo-5710764.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Alpine Mist" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-xl font-light mb-2">Morning Mist (Swiss Alps)</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-widest mb-4">Harvested 04:32 AM / Altitude 2,400m</p>
+                    <p class="text-lg font-medium">$420.00</p>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden mb-6 bg-slate-100">
+                        <img src="https://images.pexels.com/photos/31106203/pexels-photo-31106203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Golden Hour" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-xl font-light mb-2">Sunset Stratus (Aegean Sea)</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-widest mb-4">Harvested 07:11 PM / Saline Rich</p>
+                    <p class="text-lg font-medium">$585.00</p>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden mb-6 bg-slate-100">
+                        <img src="https://images.pexels.com/photos/17845906/pexels-photo-17845906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Storm Front" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <h3 class="text-xl font-light mb-2">Static Cumulus (Andean Peak)</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-widest mb-4">Ionized Particles / High Pressure</p>
+                    <p class="text-lg font-medium">$710.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Narrative Section -->
+    <section class="py-24 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+                <div class="relative">
+                    <img src="https://images.pexels.com/photos/31362791/pexels-photo-31362791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Harvesting" class="relative z-10 w-full h-[600px] object-cover">
+                    <div class="absolute -top-6 -left-6 w-64 h-64 border border-blue-200 z-0 hidden lg:block"></div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <span class="text-blue-500 uppercase tracking-widest text-xs font-bold mb-4 block underline decoration-slate-200 underline-offset-8">Our Philosophy</span>
+                <h2 class="text-4xl md:text-5xl font-thin leading-tight mb-8">Atmosphere is the ultimate <span class="italic font-serif">interior décor</span>.</h2>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    We believe your home’s air should be more than just oxygen. Our artisans travel to the most remote corners of the globe to capture localized weather patterns, preserving the visual and molecular essence of a single moment in time.
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-10">
+                    Once released via our proprietary slow-diffuse valve, the bottled cloud subtly alters the light refraction and humidity of your living space, creating a bespoke climate aesthetic.
+                </p>
+                <a href="curation.html" class="inline-block px-8 py-4 bg-transparent border border-slate-300 hover:border-slate-900 transition-all text-xs uppercase tracking-widest font-bold">Discover Harvesting</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-24 px-6 text-center border-t border-slate-100">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-light mb-8">Be Notified of the Next Storm Front</h2>
+            <div class="flex flex-col md:flex-row gap-2">
+                <input type="email" placeholder="Email Address" class="flex-grow px-6 py-4 bg-slate-100 focus:outline-none focus:ring-1 focus:ring-blue-300">
+                <button class="px-8 py-4 bg-slate-900 text-white uppercase text-xs tracking-widest hover:bg-blue-600 transition-colors">Subscribe</button>
+            </div>
+            <p class="mt-6 text-slate-400 text-xs italic">Limited drops only. Harvesting season ends in October.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-100 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-light tracking-widest uppercase">
+                Aetheris<span class="text-blue-400">.</span>
+            </div>
+            <div class="flex space-x-8 text-xs uppercase tracking-widest text-slate-500">
+                <a href="index.html" class="hover:text-slate-900">Home</a>
+                <a href="shop.html" class="hover:text-slate-900">Shop</a>
+                <a href="curation.html" class="hover:text-slate-900">Curation</a>
+                <a href="#" class="hover:text-slate-900">Instagram</a>
+            </div>
+            <div class="text-xs text-slate-400 tracking-tighter">
+                &copy; 2023 Aetheris Atmospheric Artisans. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
