@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shop | Atmos - Bottled Atmospheric Clouds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;1,700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .cloud-gradient { background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%); }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-tighter serif italic">ATMOS</div>
+            <div class="hidden md:flex space-x-12 text-sm font-medium tracking-widest uppercase">
+                <a href="index.html" class="hover:text-sky-600 transition">Home</a>
+                <a href="shop.html" class="text-sky-600">Shop</a>
+                <a href="curation.html" class="hover:text-sky-600 transition">Curation</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="relative p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span class="absolute top-0 right-0 bg-sky-500 text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-12 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl serif mb-4">The Marketplace</h1>
+            <p class="text-slate-500 max-w-xl mx-auto uppercase tracking-widest text-xs">Authentic cloud harvests from worldwide micro-climates</p>
+        </div>
+    </header>
+
+    <!-- Filter Bar -->
+    <section class="border-y border-slate-100 bg-white sticky top-20 z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex space-x-8 text-sm">
+                <button class="font-semibold text-sky-600 underline underline-offset-8">All Elevations</button>
+                <button class="text-slate-400 hover:text-slate-600 transition">Low Stratus</button>
+                <button class="text-slate-400 hover:text-slate-600 transition">Mid-Alt Cumulus</button>
+                <button class="text-slate-400 hover:text-slate-600 transition">High Cirrus</button>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-xs uppercase tracking-tighter text-slate-400 font-bold">Sort By</span>
+                <select class="bg-transparent text-sm border-none focus:ring-0 cursor-pointer font-medium">
+                    <option>Newest Harvest</option>
+                    <option>Pressure (Low to High)</option>
+                    <option>Artisan Popularity</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <main class="max-w-7xl mx-auto px-6 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            
+            <!-- Product 1 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/5710764/pexels-photo-5710764.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 left-4 bg-white/90 px-3 py-1 text-[10px] uppercase tracking-widest font-bold">Limited Harvest</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Dusk Nimbus Vessel</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Elias Thorne • 1013 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$240</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/17845890/pexels-photo-17845890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 left-4 bg-white/90 px-3 py-1 text-[10px] uppercase tracking-widest font-bold">New Arrival</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Morning Mist Fraction</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Sarah Vane • 1018 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$185</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/31106203/pexels-photo-31106203.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">High-Altitude Cirrus</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Julian More • 300 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$420</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/17845906/pexels-photo-17845906.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Storm Cell Core</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Marcus Storm • 998 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$310</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/37098587/pexels-photo-37098587.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                    <div class="absolute top-4 left-4 bg-rose-500 text-white px-3 py-1 text-[10px] uppercase tracking-widest font-bold">Only 2 Left</div>
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Fjord Fog Extract</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Lena Berg • 1022 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$275</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/31362791/pexels-photo-31362791.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Golden Hour Cumulus</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Oliver Sky • 1011 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$195</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/4028952/pexels-photo-4028952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Arctic Low Stratus</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Nook Frost • 1030 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$350</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="group">
+                <div class="relative aspect-[4/5] overflow-hidden bg-slate-200 mb-6">
+                    <img src="https://images.pexels.com/photos/32637595/pexels-photo-32637595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Cloud Bottle" class="object-cover w-full h-full group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="serif text-xl mb-1">Valley Vapor Bloom</h3>
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-4">Artisan: Gaia Green • 1005 hPa</p>
+                    </div>
+                    <p class="font-medium text-lg">$160</p>
+                </div>
+                <button class="w-full py-4 border border-slate-900 text-xs uppercase tracking-widest font-bold hover:bg-slate-900 hover:text-white transition duration-300">Acquire Atmosphere</button>
+            </div>
+
+        </div>
+
+        <div class="mt-20 flex justify-center">
+            <nav class="flex space-x-2">
+                <a href="#" class="px-4 py-2 bg-slate-900 text-white text-sm">1</a>
+                <a href="#" class="px-4 py-2 border border-slate-200 text-sm hover:bg-slate-100 transition">2</a>
+                <a href="#" class="px-4 py-2 border border-slate-200 text-sm hover:bg-slate-100 transition">3</a>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-2xl text-white font-bold tracking-tighter serif italic mb-6">ATMOS</div>
+                <p class="max-w-sm text-sm leading-relaxed">
+                    Connecting climate enthusiasts with the world's most delicate atmospheric phenomena, preserved through proprietary ethical harvesting methods.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-widest font-bold mb-6">Explore</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                    <li><a href="shop.html" class="hover:text-white transition">Shop All</a></li>
+                    <li><a href="curation.html" class="hover:text-white transition">Artisan Curations</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase tracking-widest font-bold mb-6">Join The Drift</h4>
+                <div class="flex border-b border-slate-700 pb-2">
+                    <input type="email" placeholder="Email Address" class="bg-transparent border-none focus:ring-0 text-sm w-full">
+                    <button class="text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-[10px] uppercase tracking-[0.2em] flex justify-between">
+            <p>&copy; 2024 Atmos Atmospheric Marketplace</p>
+            <div class="space-x-4 font-bold">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Ethics</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
